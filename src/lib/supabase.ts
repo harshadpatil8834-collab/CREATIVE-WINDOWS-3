@@ -4,7 +4,7 @@ const supabaseUrl = import.meta.env.VITE_SUPABASE_URL;
 const supabaseAnonKey = import.meta.env.VITE_SUPABASE_ANON_KEY;
 
 const isValidUrl = (url: string | undefined): url is string => {
-  if (!url) return false;
+  if (!url || url === 'https://your-project-url.supabase.co') return false;
   try {
     new URL(url);
     return true;
@@ -13,15 +13,14 @@ const isValidUrl = (url: string | undefined): url is string => {
   }
 };
 
-const finalUrl = isValidUrl(supabaseUrl) ? supabaseUrl : 'https://placeholder-project.supabase.co';
-const finalKey = supabaseAnonKey || 'placeholder-key';
+const isConfigured = isValidUrl(supabaseUrl) && !!supabaseAnonKey && supabaseAnonKey !== 'your-anon-key';
 
-const isConfigured = isValidUrl(supabaseUrl) && !!supabaseAnonKey;
+const finalUrl = isConfigured ? supabaseUrl : 'https://invalid-placeholder-to-trigger-error.supabase.co';
+const finalKey = isConfigured ? supabaseAnonKey : 'invalid-key';
 
 if (!isConfigured) {
-  console.warn('Supabase configuration is incomplete or invalid. Please set VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY in your environment.');
-} else {
-  console.log('Supabase is configured with URL:', supabaseUrl?.substring(0, 15) + '...');
+  console.error('SUPABASE ERROR: Configuration is missing or using default placeholders.');
+  console.error('Please add VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY to your AI Studio Secrets.');
 }
 
 export const supabase = createClient(finalUrl, finalKey);

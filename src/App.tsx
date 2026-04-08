@@ -440,29 +440,37 @@ const ContactForm = () => {
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    
+    if (!isConfigured) {
+      setError('Supabase is not configured. Please add VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY to your Secrets in AI Studio Settings.');
+      return;
+    }
+
     setLoading(true);
     setError(null);
 
-    const { error } = await supabase
-      .from('contact_submissions')
-      .insert([
-        { name, email, subject, message }
-      ]);
+    try {
+      const { error } = await supabase
+        .from('contact_submissions')
+        .insert([
+          { name, email, subject, message }
+        ]);
 
-    if (error) {
-      console.error('Supabase contact submission error:', error);
-      if (error.message === 'Failed to fetch') {
-        setError('Connection failed. Please check if your Supabase URL is correct and your database is active.');
-      } else {
+      if (error) {
+        console.error('Supabase contact submission error:', error);
         setError(error.message);
+      } else {
+        setSuccess(true);
+        setName('');
+        setEmail('');
+        setMessage('');
       }
-    } else {
-      setSuccess(true);
-      setName('');
-      setEmail('');
-      setMessage('');
+    } catch (err) {
+      console.error('Unexpected error during submission:', err);
+      setError('Failed to connect to the database. Please check your Supabase URL and network connection.');
+    } finally {
+      setLoading(false);
     }
-    setLoading(false);
   };
 
   if (success) {
