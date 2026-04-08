@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Times New Roman", Times, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-gold: #D4AF37;
+  --color-gold-light: #E5C76B;
+}
+
+:root {
+  color-scheme: dark;
+  font-family: "Times New Roman", Times, serif;
+}
+
+body {
+  @apply bg-zinc-950 text-white antialiased;
+}
