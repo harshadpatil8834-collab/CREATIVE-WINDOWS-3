@@ -51,28 +51,28 @@ const WINDOW_TYPES: WindowType[] = [
     id: 1,
     name: "uPVC Window Frame",
     description: "High-quality uPVC window frames with integrated security grills for maximum safety and durability.",
-    image: "https://images.unsplash.com/photo-1516455590571-18256e5bb9ff?auto=format&fit=crop&q=80&w=600",
+    image: "https://5.imimg.com/data5/SELLER/Default/2023/3/295433367/YV/XG/XW/186745484/upvc-window-with-grill-500x500.jpg",
     price: "₹550/sq ft"
   },
   {
     id: 2,
     name: "uPVC Sliding Window",
     description: "Smooth-gliding uPVC windows that offer excellent ventilation and a modern aesthetic for any room.",
-    image: "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&q=80&w=600",
+    image: "https://5.imimg.com/data5/SELLER/Default/2023/8/339271354/ZD/IH/AP/3062573/ef19b6c6-045a-4c03-ac4f-bcde3b4dac92-500x500.jpeg",
     price: "₹460/Piece"
   },
   {
     id: 3,
     name: "3 Feet uPVC Circle Top Window",
     description: "Elegant 3-feet circle top windows that add architectural interest and classic style to your home.",
-    image: "https://images.unsplash.com/photo-1527359443443-84a48ace7e02?auto=format&fit=crop&q=80&w=600",
+    image: "https://5.imimg.com/data5/SELLER/Default/2025/11/564061533/BA/CQ/TV/18404452/upvc-arch-windows-500x500.png",
     price: "₹1,300/sq ft"
   },
   {
     id: 4,
     name: "Side-Opening Windows",
     description: "Windows that open like a door. Perfect for letting in lots of fresh air and giving you a full view.",
-    image: "https://images.unsplash.com/photo-1503708928676-1cb796a0891e?auto=format&fit=crop&q=80&w=600",
+    image: "https://scontent.fnag4-4.fna.fbcdn.net/v/t39.30808-6/472065939_611515781246772_5777624263143423571_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=107&ccb=1-7&_nc_sid=7b2446&_nc_ohc=f8deg9jdGxkQ7kNvwFnDC2U&_nc_oc=AdqFyAMuFYDjMoD2XMKZR7UlbXfwS1wY5CGRSXDN6bjlwDIxUZSkD5edCxLuKt2KEz4&_nc_zt=23&_nc_ht=scontent.fnag4-4.fna&_nc_gid=E9ZnoO91lBrNyyddCuaY9Q&_nc_ss=7a389&oh=00_Af1GMYt4jQs_AYz1nF75dW8QcaRIzIjHwIZ5T4q5xaVISw&oe=69D579ED",
     price: "₹5,200/sq ft"
   }
 ];
