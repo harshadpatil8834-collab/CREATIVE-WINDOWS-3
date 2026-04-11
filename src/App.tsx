@@ -28,6 +28,7 @@ interface WindowType {
   name: string;
   description: string;
   image: string;
+  price: string;
 }
 
 interface Review {
@@ -48,39 +49,31 @@ interface FAQ {
 const WINDOW_TYPES: WindowType[] = [
   {
     id: 1,
-    name: "Classic Sliding Windows",
-    description: "Traditional windows that slide up and down easily. Great for any home and very easy to clean.",
-    image: "https://images.unsplash.com/photo-1509644851169-2acc08aa25b5?auto=format&fit=crop&q=80&w=800"
+    name: "uPVC Window Frame",
+    description: "High-quality uPVC window frames with integrated security grills for maximum safety and durability.",
+    image: "https://images.unsplash.com/photo-1516455590571-18256e5bb9ff?auto=format&fit=crop&q=80&w=600",
+    price: "₹550/sq ft"
   },
   {
     id: 2,
-    name: "Side-Opening Windows",
-    description: "Windows that open like a door. Perfect for letting in lots of fresh air and giving you a full view.",
-    image: "https://scontent.fnag4-4.fna.fbcdn.net/v/t39.30808-6/472065939_611515781246772_5777624263143423571_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=107&ccb=1-7&_nc_sid=7b2446&_nc_ohc=f8deg9jdGxkQ7kNvwFnDC2U&_nc_oc=AdqFyAMuFYDjMoD2XMKZR7UlbXfwS1wY5CGRSXDN6bjlwDIxUZSkD5edCxLuKt2KEz4&_nc_zt=23&_nc_ht=scontent.fnag4-4.fna&_nc_gid=E9ZnoO91lBrNyyddCuaY9Q&_nc_ss=7a389&oh=00_Af1GMYt4jQs_AYz1nF75dW8QcaRIzIjHwIZ5T4q5xaVISw&oe=69D579ED"
+    name: "uPVC Sliding Window",
+    description: "Smooth-gliding uPVC windows that offer excellent ventilation and a modern aesthetic for any room.",
+    image: "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&q=80&w=600",
+    price: "₹460/Piece"
   },
   {
     id: 3,
-    name: "Modern Sliding Windows",
-    description: "Simple windows that slide sideways. They save space and look great in modern houses.",
-    image: "https://5.imimg.com/data5/SELLER/Default/2023/8/339271354/ZD/IH/AP/3062573/ef19b6c6-045a-4c03-ac4f-bcde3b4dac92-500x500.jpeg"
+    name: "3 Feet uPVC Circle Top Window",
+    description: "Elegant 3-feet circle top windows that add architectural interest and classic style to your home.",
+    image: "https://images.unsplash.com/photo-1527359443443-84a48ace7e02?auto=format&fit=crop&q=80&w=600",
+    price: "₹1,300/sq ft"
   },
   {
     id: 4,
-    name: "UPVC Arch Windows",
-    description: "Beautiful curved windows that add a touch of elegance and style to your home architecture.",
-    image: "https://5.imimg.com/data5/SELLER/Default/2025/11/564061533/BA/CQ/TV/18404452/upvc-arch-windows-500x500.png"
-  },
-  {
-    id: 5,
-    name: "Premium Wooden Windows",
-    description: "High-quality wooden frames that bring warmth and a classic look to your home's interior.",
-    image: "https://5.imimg.com/data5/SELLER/Default/2022/10/XG/XW/WK/13812832/teak-wood-window-500x500.jpg"
-  },
-  {
-    id: 6,
-    name: "Modern Residential Windows",
-    description: "Sleek, large-pane windows designed for modern architecture and maximum natural light.",
-    image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=800"
+    name: "Side-Opening Windows",
+    description: "Windows that open like a door. Perfect for letting in lots of fresh air and giving you a full view.",
+    image: "https://images.unsplash.com/photo-1503708928676-1cb796a0891e?auto=format&fit=crop&q=80&w=600",
+    price: "₹5,200/sq ft"
   }
 ];
 
@@ -139,23 +132,48 @@ const STATIC_REVIEWS: Review[] = [
 const FAQS: FAQ[] = [
   {
     id: 1,
-    question: "How long does it take to install?",
-    answer: "Most home window jobs are done in 1 or 2 days. It depends on how many windows you need."
+    question: "What types of windows do you offer?",
+    answer: "We offer a wide range of premium uPVC and VEKA windows, including sliding, casement, fixed, and custom designs."
   },
   {
     id: 2,
-    question: "Do you have a guarantee?",
-    answer: "Yes! We have a lifetime guarantee on our window frames and a 20-year guarantee on the glass."
+    question: "Can I order custom-sized windows?",
+    answer: "Yes, we provide fully customized window solutions tailored to your project requirements."
   },
   {
     id: 3,
-    question: "Will these windows save me money?",
-    answer: "Yes. Our windows are built to keep heat in during winter and out during summer, which lowers your bills."
+    question: "Do you provide installation services?",
+    answer: "Yes, our team offers professional fitting, fixing, and complete installation services."
   },
   {
     id: 4,
-    question: "Is the first visit free?",
-    answer: "Yes, we come to your home and give you a price for free. No pressure to buy."
+    question: "Can you replace old windows with new ones?",
+    answer: "Yes, we specialize in replacing outdated or damaged windows with modern, efficient systems."
+  },
+  {
+    id: 5,
+    question: "Are your windows weather-resistant?",
+    answer: "Yes, our windows are built to withstand heat, rain, wind, and moisture for long-lasting durability."
+  },
+  {
+    id: 6,
+    question: "Do your windows require maintenance?",
+    answer: "Our uPVC and VEKA windows require minimal maintenance and are easy to clean."
+  },
+  {
+    id: 7,
+    question: "How long does installation take?",
+    answer: "Most standard installations are completed within 1–2 days, depending on project size."
+  },
+  {
+    id: 8,
+    question: "How can I request a quotation?",
+    answer: "Contact us through our website, phone, or email for a free personalized quote."
+  },
+  {
+    id: 9,
+    question: "Do you provide warranty on products and services?",
+    answer: "Yes, we offer warranty coverage on both our window products and installation services."
   }
 ];
 
@@ -839,83 +857,47 @@ export default function App() {
 
       {/* About Us Section */}
       <section id="about" className="py-24 bg-zinc-950">
-        <div className="max-w-7xl mx-auto px-6">
-          <div className="grid lg:grid-cols-2 gap-16 items-center">
-            <motion.div
-              initial={{ opacity: 0, x: -50 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              className="relative"
-            >
-              <div className="absolute -top-4 -left-4 w-24 h-24 bg-gold/10 rounded-full blur-2xl" />
-              <div className="grid grid-cols-2 gap-4 relative z-10">
-                <img 
-                  src="https://images.unsplash.com/photo-1516455590571-18256e5bb9ff?auto=format&fit=crop&q=80&w=600" 
-                  alt="Classic Window" 
-                  className="rounded-2xl shadow-lg border border-gold/10 w-full h-48 object-cover"
-                  referrerPolicy="no-referrer"
-                />
-                <img 
-                  src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&q=80&w=600" 
-                  alt="Modern Window" 
-                  className="rounded-2xl shadow-lg border border-gold/10 w-full h-48 object-cover mt-8"
-                  referrerPolicy="no-referrer"
-                />
-                <img 
-                  src="https://images.unsplash.com/photo-1527359443443-84a48ace7e02?auto=format&fit=crop&q=80&w=600" 
-                  alt="Luxury Window" 
-                  className="rounded-2xl shadow-lg border border-gold/10 w-full h-48 object-cover col-span-2"
-                  referrerPolicy="no-referrer"
-                />
-              </div>
-              <div className="absolute -bottom-6 -right-6 bg-gold p-6 rounded-2xl shadow-xl z-20 hidden md:block">
-                <div className="text-zinc-950 text-center">
-                  <div className="text-3xl font-bold mb-0.5">10+</div>
-                  <div className="text-[10px] font-bold uppercase tracking-widest">Years Expertise</div>
+        <div className="max-w-3xl mx-auto px-6 text-center">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+          >
+            <SectionHeading 
+              title="Our Story" 
+              subtitle="We have been building high-quality windows for over 10 years. We care about making things right and making them last."
+              centered
+            />
+            <div className="space-y-8 mt-12 max-w-2xl mx-auto text-left">
+              <div className="flex gap-6 items-start">
+                <div className="flex-shrink-0 bg-zinc-900 w-14 h-14 rounded-2xl flex items-center justify-center border border-gold/20 shadow-lg shadow-gold/5">
+                  <CheckCircle2 className="text-gold w-7 h-7" />
+                </div>
+                <div>
+                  <h4 className="text-2xl font-bold text-white mb-2">High Quality</h4>
+                  <p className="text-zinc-400 text-lg">We test every window to make sure it is strong and keeps your home warm.</p>
                 </div>
               </div>
-            </motion.div>
-
-            <motion.div
-              initial={{ opacity: 0, x: 50 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-            >
-              <SectionHeading 
-                title="Our Story" 
-                subtitle="We have been building high-quality windows for over 10 years. We care about making things right and making them last."
-              />
-              <div className="space-y-6">
-                <div className="flex gap-4">
-                  <div className="flex-shrink-0 bg-zinc-900 w-12 h-12 rounded-xl flex items-center justify-center border border-gold/20">
-                    <CheckCircle2 className="text-gold w-6 h-6" />
-                  </div>
-                  <div>
-                    <h4 className="text-xl font-bold text-white mb-2">High Quality</h4>
-                    <p className="text-zinc-400">We test every window to make sure it is strong and keeps your home warm.</p>
-                  </div>
+              <div className="flex gap-6 items-start">
+                <div className="flex-shrink-0 bg-zinc-900 w-14 h-14 rounded-2xl flex items-center justify-center border border-gold/20 shadow-lg shadow-gold/5">
+                  <CheckCircle2 className="text-gold w-7 h-7" />
                 </div>
-                <div className="flex gap-4">
-                  <div className="flex-shrink-0 bg-zinc-900 w-12 h-12 rounded-xl flex items-center justify-center border border-gold/20">
-                    <CheckCircle2 className="text-gold w-6 h-6" />
-                  </div>
-                  <div>
-                    <h4 className="text-xl font-bold text-white mb-2">Eco-Friendly</h4>
-                    <p className="text-zinc-400">We use materials that are good for the planet and help you save on energy bills.</p>
-                  </div>
-                </div>
-                <div className="flex gap-4">
-                  <div className="flex-shrink-0 bg-zinc-900 w-12 h-12 rounded-xl flex items-center justify-center border border-gold/20">
-                    <CheckCircle2 className="text-gold w-6 h-6" />
-                  </div>
-                  <div>
-                    <h4 className="text-xl font-bold text-white mb-2">Expert Help</h4>
-                    <p className="text-zinc-400">Our team fits your windows perfectly so you don't have to worry about anything.</p>
-                  </div>
+                <div>
+                  <h4 className="text-2xl font-bold text-white mb-2">Eco-Friendly</h4>
+                  <p className="text-zinc-400 text-lg">We use materials that are good for the planet and help you save on energy bills.</p>
                 </div>
               </div>
-            </motion.div>
-          </div>
+              <div className="flex gap-6 items-start">
+                <div className="flex-shrink-0 bg-zinc-900 w-14 h-14 rounded-2xl flex items-center justify-center border border-gold/20 shadow-lg shadow-gold/5">
+                  <CheckCircle2 className="text-gold w-7 h-7" />
+                </div>
+                <div>
+                  <h4 className="text-2xl font-bold text-white mb-2">Expert Help</h4>
+                  <p className="text-zinc-400 text-lg">Our team fits your windows perfectly so you don't have to worry about anything.</p>
+                </div>
+              </div>
+            </div>
+          </motion.div>
         </div>
       </section>
 
@@ -945,7 +927,7 @@ export default function App() {
                 className="bg-zinc-950 p-8 rounded-3xl shadow-lg hover:shadow-gold/10 transition-all group border border-gold/5"
               >
                 <div className="bg-gold/10 w-14 h-14 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-gold group-hover:text-zinc-950 transition-colors">
-                  {React.cloneElement(service.icon as React.ReactElement, { className: "w-7 h-7" })}
+                  {React.cloneElement(service.icon as React.ReactElement<any>, { className: "w-7 h-7" })}
                 </div>
                 <h4 className="text-xl font-bold text-white mb-3">{service.title}</h4>
                 <p className="text-zinc-400 leading-relaxed">{service.desc}</p>
@@ -981,7 +963,12 @@ export default function App() {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/20 to-transparent opacity-80 group-hover:opacity-90 transition-opacity" />
                 <div className="absolute bottom-0 left-0 right-0 p-8">
-                  <h4 className="text-2xl font-bold text-white mb-2">{window.name}</h4>
+                  <div className="flex items-center justify-between mb-2">
+                    <h4 className="text-2xl font-bold text-white">{window.name}</h4>
+                    <span className="bg-gold text-zinc-950 px-3 py-1 rounded-full text-xs font-bold shadow-lg">
+                      {window.price}
+                    </span>
+                  </div>
                   <p className="text-zinc-300 text-sm mb-6 line-clamp-2 opacity-0 group-hover:opacity-100 transition-all translate-y-4 group-hover:translate-y-0">
                     {window.description}
                   </p>
@@ -1063,7 +1050,7 @@ export default function App() {
       <section id="faq" className="py-24 bg-zinc-950">
         <div className="max-w-3xl mx-auto px-6">
           <SectionHeading 
-            title="Common Questions" 
+            title="Frequently Asked Questions" 
             subtitle="We want you to feel comfortable with your choice. Here are answers to things people often ask us."
             centered
           />
@@ -1214,6 +1201,22 @@ export default function App() {
           </div>
         </div>
       </footer>
+
+      {/* Floating Expertise Badge */}
+      <motion.a
+        href="#about"
+        initial={{ opacity: 0, x: -20 }}
+        animate={{ opacity: 1, x: 0 }}
+        whileHover={{ scale: 1.05, x: 5 }}
+        whileTap={{ scale: 0.95 }}
+        className="fixed bottom-8 left-8 z-50 hidden md:flex items-center gap-3 bg-gold text-zinc-950 p-4 rounded-2xl shadow-[0_0_20px_rgba(212,175,55,0.3)] hover:shadow-[0_0_30px_rgba(212,175,55,0.5)] transition-all border border-white/10 group"
+      >
+        <div className="text-2xl font-bold leading-none">10+</div>
+        <div className="text-[10px] font-bold uppercase tracking-widest leading-tight">
+          Years<br />Expertise
+        </div>
+        <ArrowRight className="w-4 h-4 opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all" />
+      </motion.a>
     </div>
   );
 }
