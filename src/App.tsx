@@ -450,6 +450,7 @@ const LoginModal = ({ isOpen, onClose }: { isOpen: boolean; onClose: () => void 
 const ContactForm = () => {
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
+  const [phone, setPhone] = useState('');
   const [subject, setSubject] = useState('Start a New Project');
   const [message, setMessage] = useState('');
   const [loading, setLoading] = useState(false);
@@ -471,7 +472,7 @@ const ContactForm = () => {
       const { error } = await supabase
         .from('contact_submissions')
         .insert([
-          { name, email, subject, message }
+          { name, email, phone, subject, message }
         ]);
 
       if (error) {
@@ -481,6 +482,7 @@ const ContactForm = () => {
         setSuccess(true);
         setName('');
         setEmail('');
+        setPhone('');
         setMessage('');
       }
     } catch (err) {
@@ -540,18 +542,31 @@ const ContactForm = () => {
           />
         </div>
       </div>
-      <div className="space-y-2">
-        <label className="text-sm font-semibold text-zinc-300 ml-1">What do you need?</label>
-        <select 
-          value={subject}
-          onChange={(e) => setSubject(e.target.value)}
-          className="w-full bg-zinc-950 border border-zinc-800 rounded-xl py-3 px-4 text-white focus:outline-none focus:ring-2 focus:ring-gold/20 focus:border-gold transition-all"
-        >
-          <option>Start a New Project</option>
-          <option>Fix My Windows</option>
-          <option>General Question</option>
-          <option>Other</option>
-        </select>
+      <div className="grid md:grid-cols-2 gap-6">
+        <div className="space-y-2">
+          <label className="text-sm font-semibold text-zinc-300 ml-1">Contact Number</label>
+          <input 
+            type="tel" 
+            value={phone}
+            onChange={(e) => setPhone(e.target.value)}
+            placeholder="+91 98765 43210" 
+            required
+            className="w-full bg-zinc-950 border border-zinc-800 rounded-xl py-3 px-4 text-white focus:outline-none focus:ring-2 focus:ring-gold/20 focus:border-gold transition-all" 
+          />
+        </div>
+        <div className="space-y-2">
+          <label className="text-sm font-semibold text-zinc-300 ml-1">What do you need?</label>
+          <select 
+            value={subject}
+            onChange={(e) => setSubject(e.target.value)}
+            className="w-full bg-zinc-950 border border-zinc-800 rounded-xl py-3 px-4 text-white focus:outline-none focus:ring-2 focus:ring-gold/20 focus:border-gold transition-all"
+          >
+            <option>Start a New Project</option>
+            <option>Fix My Windows</option>
+            <option>General Question</option>
+            <option>Other</option>
+          </select>
+        </div>
       </div>
       <div className="space-y-2">
         <label className="text-sm font-semibold text-zinc-300 ml-1">Message</label>
